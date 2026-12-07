@@ -47,7 +47,7 @@ flowchart LR
 
 ### ⚡ What I build
 
-| | |
+| What | How |
 |---|---|
 | 🤖 **AI agents** | Autonomous agents that reason, plan and act: answer business questions over live data, classify documents and audio, run multi-step workflows. Multi-agent orchestration with leader / reviewer roles. |
 | 🔌 **MCP servers** | Custom Model Context Protocol servers that connect LLMs to databases, cloud services, browsers and internal tools, with clear permissions and guardrails. |
@@ -91,7 +91,7 @@ Construyo software de punta a punta: desde la base de datos y la API hasta la pa
 
 ### ⚡ Qué construyo
 
-| | |
+| Qué | Cómo |
 |---|---|
 | 🤖 **Agentes de IA** | Agentes autónomos que razonan, planean y actúan: responden preguntas del negocio sobre datos en vivo, clasifican documentos y audios, ejecutan flujos de varios pasos. Orquestación multi-agente con roles de líder y revisor. |
 | 🔌 **Servidores MCP** | Servidores Model Context Protocol a la medida que conectan LLMs con bases de datos, servicios en la nube, navegadores y herramientas internas, con permisos y controles claros. |
@@ -140,10 +140,10 @@ Construyo software de punta a punta: desde la base de datos y la API hasta la pa
 
 ## 🚀 Let's build something · Construyamos algo
 
-**Have an idea? I'll help you build it.**
+**Have an idea? I'll help you build it.**<br/>
 **¿Tienes una idea? Te ayudo a construirla.**
 
-AI agents · MCP servers · websites · apps · APIs · data pipelines
+AI agents · MCP servers · websites · apps · APIs · data pipelines<br/>
 Agentes de IA · servidores MCP · páginas web · aplicaciones · APIs · pipelines de datos
 
 <a href="mailto:ing.sean.pro@gmail.com"><img src="https://img.shields.io/badge/Write_me_·_Escríbeme-7C5CFF?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
